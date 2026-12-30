@@ -1,0 +1,10 @@
+{
+  "name": "orb-pet",
+  "productName": "Orb Pet",
+  "version": "1.0.0",
+  "description": "A 3D hologram orb that lives on the Windows desktop",
+  "main": "main.js",
+  "private": true,
+  "scripts": { "prestart": "node build.js", "start": "electron ." },
+  "devDependencies": { "electron": "45.8.3" }
+}
