@@ -197,7 +197,6 @@ if (!app.requestSingleInstanceLock()) app.quit();
 else app.whenReady().then(() => {
   session.defaultSession.webRequest.onBeforeRequest((d, cb) => cb({ cancel: !/^(file|data|blob|devtools):/.test(d.url) }));   // never uses the internet
   restore();
-  if (OWN && !set.startAsked) { app.setLoginItemSettings({ openAtLogin: true }); set.startAsked = true; save(); }   // comes back after a restart; can be turned off in the menu
   win = new BrowserWindow({ width: S, height: S, x: Math.round(p.x - S / 2), y: Math.round(p.y - S / 2), transparent: true, frame: false, resizable: false, movable: false, hasShadow: false,
     skipTaskbar: true, focusable: false, alwaysOnTop: true, fullscreenable: false, maximizable: false, minimizable: false, show: false, title: 'Orb Pet',
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, nodeIntegration: false, sandbox: true, backgroundThrottling: false, autoplayPolicy: 'no-user-gesture-required' } });

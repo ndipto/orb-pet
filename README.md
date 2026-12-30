@@ -2,13 +2,23 @@
 
 A 3D hologram orb that lives on the Windows desktop and shows nine emotions based on what is happening on the PC. No AI, no internet use.
 
-![The nine emotions](docs/orb-emotions.png)
+![Orb Pet acting out its nine emotions](docs/orb-pet.webp)
 
-*Early design picture. The finished pet looks slightly different.*
+[Watch with sound](https://github.com/ndipto/orb-pet/releases/latest/download/orb-pet.mp4)
 
-## Run it
+## Get it
 
-You need Windows 10 or 11 and [Node.js](https://nodejs.org).
+1. [Download for Windows](https://github.com/ndipto/orb-pet/releases/latest/download/Orb-Pet-1.0.0-Windows.zip) (about 146 MB)
+2. Unzip it
+3. Open the folder and double-click `Orb Pet.exe`
+
+Windows may say "Windows protected your PC", because the app is not signed. If you would rather not trust a ready-made app, run it from the source below.
+
+To close the pet, right-click it and choose Close. "Start with Windows" is in the same menu and is off until you turn it on.
+
+## Run it from the source
+
+You need 64-bit Windows 10 or 11 and [Node.js](https://nodejs.org).
 
 ```
 git clone https://github.com/ndipto/orb-pet.git
@@ -18,8 +28,6 @@ npm start
 ```
 
 The first start builds a small helper, `watcher.exe`, from `watcher.cs`, using the C# compiler that comes with Windows. Without it the pet still runs, but does not react to the PC.
-
-To close the pet, right-click it and choose Close. "Start with Windows" is in the same menu and is off until you turn it on.
 
 ## Files
 
