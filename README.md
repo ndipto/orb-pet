@@ -116,3 +116,7 @@ Close the pet, edit, start it again.
 ## Built with
 
 [Electron](https://www.electronjs.org) and [three.js](https://threejs.org) r128 (MIT licence, in `vendor/LICENSE`).
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). three.js has its own MIT licence in `vendor/LICENSE`.
